@@ -9,3 +9,5 @@ Here in gray written CSS selectors, in black - links to elements in the class in
 - `DOM.score` shows current score
 - `DOM.pauseButton` switches screens: from Game to Menu
 - `DOM.field` is table with `Card` class instances in cells, when cards are taking (while animation in menu), they are moving in `DOM.field` element
+- `DOM.deskContainer` contain cards from `DOM.field` when they are taking and menu screen appears (presented in `Menu` DOM tree description)
+
